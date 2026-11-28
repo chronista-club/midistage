@@ -1,4 +1,7 @@
-# midistage
+# midistage (Archived — Merged into [chronista-club/lnx](https://github.com/chronista-club/lnx))
+
+> [!IMPORTANT]
+> **This repository has been unified into [`chronista-club/lnx`](https://github.com/chronista-club/lnx) (`lnx-server` / `lnx-protocol` / `lnx-gear` / `lnx-client` / Swift `LnxClient`) as of `lnx v0.2.0` (2026-11-28) and is now archived.**
 
 **English** | [日本語](README.ja.md)
 

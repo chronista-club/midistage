@@ -1,4 +1,7 @@
-# midistage
+# midistage（アーカイブ済み — [chronista-club/lnx](https://github.com/chronista-club/lnx) に統合）
+
+> [!IMPORTANT]
+> **このリポジトリの全機能（サービス・プロトコル・コントローラプロファイル・Rust/Swift SDK・3D 機材資産）は [`chronista-club/lnx`](https://github.com/chronista-club/lnx)（`lnx v0.2.0`、2026-11-28）へ統合され、アーカイブされました。**
 
 [English](README.md) | **日本語**
 
